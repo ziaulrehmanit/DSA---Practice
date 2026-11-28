@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "largest-rectangle-in-a-histogram",
+  "title": "39. Largest rectangle in a histogramPOTD",
+  "url": "https://takeuforward.org/practice/dsa/largest-rectangle-in-a-histogram",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-11-28T14:22:13.289Z",
+  "lastSolvedAt": "2026-11-28T14:22:13.289Z",
+  "attempts": [
+    {
+      "sid": "largest-rectangle-in-a-histogram-bf65e4c04578",
+      "lang": "Python3",
+      "ts": 1795875733289,
+      "file": "solution_20261128_largestrectangleinahistogrambf65e4c04578.py"
+    }
+  ]
+}
