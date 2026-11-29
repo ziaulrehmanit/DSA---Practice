@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "unordered-set-find-duplicate",
+  "title": "Best C++ Solution",
+  "url": "https://www.geeksforgeeks.org/problems/unordered-set-find-duplicate/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-11-29T13:29:45.523Z",
+  "lastSolvedAt": "2026-11-29T13:29:45.523Z",
+  "attempts": [
+    {
+      "sid": "unordered-set-find-duplicate-ed295048131a",
+      "lang": "Python3",
+      "ts": 1795958985523,
+      "file": "solution_20261129_unorderedsetfindduplicateed295048131a.py"
+    }
+  ]
+}
