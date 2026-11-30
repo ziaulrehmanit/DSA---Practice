@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "id": "2373",
+  "title": "Largest Local Values in a Matrix",
+  "url": "https://leetcode.com/problems/largest-local-values-in-a-matrix/",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Matrix"
+  ],
+  "firstSolvedAt": "2026-11-30T20:22:28.000Z",
+  "lastSolvedAt": "2026-11-30T20:22:28.000Z",
+  "attempts": [
+    {
+      "sid": "2206734147",
+      "lang": "Python3",
+      "ts": 1796070148000,
+      "file": "solution_20261130_2206734147.py",
+      "runtimeMs": 0,
+      "memoryKb": 19391
+    }
+  ]
+}
