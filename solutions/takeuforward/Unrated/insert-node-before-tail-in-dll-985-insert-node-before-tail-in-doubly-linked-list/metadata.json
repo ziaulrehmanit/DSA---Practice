@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "insert-node-before-tail-in-dll",
+  "title": "985. Insert node before tail in Doubly Linked List",
+  "url": "https://takeuforward.org/practice/dsa/insert-node-before-tail-in-dll",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-01T14:54:56.998Z",
+  "lastSolvedAt": "2026-12-01T14:54:56.998Z",
+  "attempts": [
+    {
+      "sid": "insert-node-before-tail-in-dll-9b0e33b93f31",
+      "lang": "Python3",
+      "ts": 1796136896998,
+      "file": "solution_20261201_insertnodebeforetailindll9b0e33b93f31.py"
+    }
+  ]
+}
