@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "balanced-array07200720",
+  "title": "Balanced Array",
+  "url": "https://www.geeksforgeeks.org/problems/balanced-array07200720/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-01T14:57:23.713Z",
+  "lastSolvedAt": "2026-12-01T14:57:23.713Z",
+  "attempts": [
+    {
+      "sid": "balanced-array07200720-550a654fcc05",
+      "lang": "Python3",
+      "ts": 1796137043713,
+      "file": "solution_20261201_balancedarray07200720550a654fcc05.py"
+    }
+  ]
+}
