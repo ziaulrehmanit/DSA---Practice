@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "id": "3289",
+  "title": "The Two Sneaky Numbers of Digitville",
+  "url": "https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Math"
+  ],
+  "firstSolvedAt": "2026-12-01T14:58:10.000Z",
+  "lastSolvedAt": "2026-12-01T14:58:10.000Z",
+  "attempts": [
+    {
+      "sid": "2207257599",
+      "lang": "Python3",
+      "ts": 1796137090000,
+      "file": "solution_20261201_2207257599.py",
+      "runtimeMs": 0,
+      "memoryKb": 18875
+    }
+  ]
+}
