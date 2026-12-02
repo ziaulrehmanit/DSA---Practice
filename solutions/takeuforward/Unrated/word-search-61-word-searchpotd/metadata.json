@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "word-search",
+  "title": "61. Word SearchPOTD",
+  "url": "https://takeuforward.org/practice/dsa/word-search",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-02T16:46:09.307Z",
+  "lastSolvedAt": "2026-12-02T16:46:09.307Z",
+  "attempts": [
+    {
+      "sid": "word-search-a7f5b13d3e67",
+      "lang": "Python3",
+      "ts": 1796229969307,
+      "file": "solution_20261202_wordsearcha7f5b13d3e67.py"
+    }
+  ]
+}
