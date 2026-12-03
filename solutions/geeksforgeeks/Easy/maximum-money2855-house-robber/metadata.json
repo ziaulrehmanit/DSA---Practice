@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "maximum-money2855",
+  "title": "House Robber",
+  "url": "https://www.geeksforgeeks.org/problems/maximum-money2855/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-03T14:23:17.381Z",
+  "lastSolvedAt": "2026-12-03T14:23:17.381Z",
+  "attempts": [
+    {
+      "sid": "maximum-money2855-e5dc37c8e8c3",
+      "lang": "Python3",
+      "ts": 1796307797381,
+      "file": "solution_20261203_maximummoney2855e5dc37c8e8c3.py"
+    }
+  ]
+}
