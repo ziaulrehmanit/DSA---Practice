@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "find-middle-of-linked-list",
+  "title": "157. Find Middle of Linked ListPOTD",
+  "url": "https://takeuforward.org/practice/dsa/find-middle-of-linked-list",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-04T13:25:54.373Z",
+  "lastSolvedAt": "2026-12-04T13:25:54.373Z",
+  "attempts": [
+    {
+      "sid": "find-middle-of-linked-list-f6e7cef3e737",
+      "lang": "Python3",
+      "ts": 1796390754373,
+      "file": "solution_20261204_findmiddleoflinkedlistf6e7cef3e737.py"
+    }
+  ]
+}
