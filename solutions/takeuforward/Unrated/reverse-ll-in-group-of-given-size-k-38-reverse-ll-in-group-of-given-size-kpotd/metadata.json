@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "reverse-ll-in-group-of-given-size-k",
+  "title": "38. Reverse LL in group of given size KPOTD",
+  "url": "https://takeuforward.org/practice/dsa/reverse-ll-in-group-of-given-size-k",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-05T18:09:40.644Z",
+  "lastSolvedAt": "2026-12-05T18:09:40.644Z",
+  "attempts": [
+    {
+      "sid": "reverse-ll-in-group-of-given-size-k-d9a061969430",
+      "lang": "Python3",
+      "ts": 1796494180644,
+      "file": "solution_20261205_reversellingroupofgivensizekd9a061969430.py"
+    }
+  ]
+}
