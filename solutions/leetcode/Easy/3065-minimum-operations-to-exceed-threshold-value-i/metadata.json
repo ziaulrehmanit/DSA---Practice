@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "id": "3065",
+  "title": "Minimum Operations to Exceed Threshold Value I",
+  "url": "https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/",
+  "difficulty": "Easy",
+  "tags": [
+    "Array"
+  ],
+  "firstSolvedAt": "2026-12-06T17:32:30.000Z",
+  "lastSolvedAt": "2026-12-06T17:32:30.000Z",
+  "attempts": [
+    {
+      "sid": "2210950564",
+      "lang": "Python3",
+      "ts": 1796578350000,
+      "file": "solution_20261206_2210950564.py",
+      "runtimeMs": 0,
+      "memoryKb": 18691
+    }
+  ]
+}
