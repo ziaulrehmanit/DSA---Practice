@@ -1,6 +1,6 @@
 # Solutions
 
-**722** problems · **883** accepted submissions
+**722** problems · **884** accepted submissions
 
 | Platform | Problems |
 |---|---:|
@@ -19,8 +19,8 @@
 
 | Date | Platform | Problem | Difficulty | Attempts |
 |---|---|---|---|---:|
+| 2026-12-06 | leetcode | [215\. Kth Largest Element in an Array](./leetcode/Medium/215-kth-largest-element-in-an-array) | Medium | 2 |
 | 2026-12-06 | geeksforgeeks | [kth\-largest\-element5034\. Code Using Heap In java \: \) t\.c \-\> O\(n\) brute force \: use two loops which will lead to TLE](./geeksforgeeks/Medium/kth-largest-element5034-code-using-heap-in-java-t-c-o-n-brute-force-use-two-loops-wh) | Medium | 1 |
-| 2026-12-06 | leetcode | [215\. Kth Largest Element in an Array](./leetcode/Medium/215-kth-largest-element-in-an-array) | Medium | 1 |
 | 2026-12-06 | leetcode | [3065\. Minimum Operations to Exceed Threshold Value I](./leetcode/Easy/3065-minimum-operations-to-exceed-threshold-value-i) | Easy | 1 |
 | 2026-12-06 | geeksforgeeks | [sum\-of\-gp2120\. Sum of GP](./geeksforgeeks/Easy/sum-of-gp2120-sum-of-gp) | Easy | 1 |
 | 2026-12-05 | takeuforward | [reverse\-ll\-in\-group\-of\-given\-size\-k\. 38\. Reverse LL in group of given size KPOTD](./takeuforward/Unrated/reverse-ll-in-group-of-given-size-k-38-reverse-ll-in-group-of-given-size-kpotd) | Unrated | 1 |
