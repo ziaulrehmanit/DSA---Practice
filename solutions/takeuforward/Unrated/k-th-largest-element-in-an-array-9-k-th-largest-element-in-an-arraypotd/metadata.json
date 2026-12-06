@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "k-th-largest-element-in-an-array",
+  "title": "9. K-th Largest element in an arrayPOTD",
+  "url": "https://takeuforward.org/practice/dsa/k-th-largest-element-in-an-array",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-06T17:51:40.550Z",
+  "lastSolvedAt": "2026-12-06T17:51:40.550Z",
+  "attempts": [
+    {
+      "sid": "k-th-largest-element-in-an-array-ecff35bfef4a",
+      "lang": "Python3",
+      "ts": 1796579500550,
+      "file": "solution_20261206_kthlargestelementinanarrayecff35bfef4a.py"
+    }
+  ]
+}
