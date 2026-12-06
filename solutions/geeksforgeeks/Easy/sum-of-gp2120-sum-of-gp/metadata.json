@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "sum-of-gp2120",
+  "title": "Sum of GP",
+  "url": "https://www.geeksforgeeks.org/problems/sum-of-gp2120/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-06T17:27:57.993Z",
+  "lastSolvedAt": "2026-12-06T17:27:57.993Z",
+  "attempts": [
+    {
+      "sid": "sum-of-gp2120-b644c9687291",
+      "lang": "Python3",
+      "ts": 1796578077993,
+      "file": "solution_20261206_sumofgp2120b644c9687291.py"
+    }
+  ]
+}
