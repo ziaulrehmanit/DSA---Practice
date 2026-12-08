@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "check-if-the-number-is-fibonacci4654",
+  "title": "Check For Fibonacci",
+  "url": "https://www.geeksforgeeks.org/problems/check-if-the-number-is-fibonacci4654/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-08T01:20:31.523Z",
+  "lastSolvedAt": "2026-12-08T01:20:31.523Z",
+  "attempts": [
+    {
+      "sid": "check-if-the-number-is-fibonacci4654-f1166ddbab17",
+      "lang": "Python3",
+      "ts": 1796692831523,
+      "file": "solution_20261208_checkifthenumberisfibonacci4654f1166ddbab17.py"
+    }
+  ]
+}
