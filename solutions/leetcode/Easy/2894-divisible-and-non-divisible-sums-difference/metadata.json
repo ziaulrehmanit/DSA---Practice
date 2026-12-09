@@ -8,7 +8,7 @@
     "Math"
   ],
   "firstSolvedAt": "2026-12-09T03:20:36.000Z",
-  "lastSolvedAt": "2026-12-09T03:20:36.000Z",
+  "lastSolvedAt": "2026-12-09T03:24:15.000Z",
   "attempts": [
     {
       "sid": "2212780719",
@@ -17,6 +17,14 @@
       "file": "solution_20261209_2212780719.py",
       "runtimeMs": 0,
       "memoryKb": 18734
+    },
+    {
+      "sid": "2212782234",
+      "lang": "Python3",
+      "ts": 1796786655000,
+      "file": "solution_20261209_2212782234.py",
+      "runtimeMs": 0,
+      "memoryKb": 18465
     }
   ]
 }

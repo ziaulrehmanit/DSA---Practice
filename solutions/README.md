@@ -1,6 +1,6 @@
 # Solutions
 
-**731** problems · **893** accepted submissions
+**731** problems · **894** accepted submissions
 
 | Platform | Problems |
 |---|---:|
@@ -19,7 +19,7 @@
 
 | Date | Platform | Problem | Difficulty | Attempts |
 |---|---|---|---|---:|
-| 2026-12-09 | leetcode | [2894\. Divisible and Non\-divisible Sums Difference](./leetcode/Easy/2894-divisible-and-non-divisible-sums-difference) | Easy | 1 |
+| 2026-12-09 | leetcode | [2894\. Divisible and Non\-divisible Sums Difference](./leetcode/Easy/2894-divisible-and-non-divisible-sums-difference) | Easy | 2 |
 | 2026-12-08 | leetcode | [263\. Ugly Number](./leetcode/Easy/263-ugly-number) | Easy | 1 |
 | 2026-12-08 | geeksforgeeks | [check\-if\-the\-number\-is\-fibonacci4654\. Check For Fibonacci](./geeksforgeeks/Easy/check-if-the-number-is-fibonacci4654-check-for-fibonacci) | Easy | 1 |
 | 2026-12-08 | takeuforward | [find\-median\-from\-data\-stream\. 31\. Find Median from Data StreamPOTD](./takeuforward/Unrated/find-median-from-data-stream-31-find-median-from-data-streampotd) | Unrated | 1 |
