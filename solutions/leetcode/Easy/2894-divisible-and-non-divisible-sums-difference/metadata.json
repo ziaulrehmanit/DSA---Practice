@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "id": "2894",
+  "title": "Divisible and Non-divisible Sums Difference",
+  "url": "https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/",
+  "difficulty": "Easy",
+  "tags": [
+    "Math"
+  ],
+  "firstSolvedAt": "2026-12-09T03:20:36.000Z",
+  "lastSolvedAt": "2026-12-09T03:20:36.000Z",
+  "attempts": [
+    {
+      "sid": "2212780719",
+      "lang": "Python3",
+      "ts": 1796786436000,
+      "file": "solution_20261209_2212780719.py",
+      "runtimeMs": 0,
+      "memoryKb": 18734
+    }
+  ]
+}
