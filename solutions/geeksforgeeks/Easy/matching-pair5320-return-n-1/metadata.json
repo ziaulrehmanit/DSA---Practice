@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "matching-pair5320",
+  "title": "return N+1;",
+  "url": "https://www.geeksforgeeks.org/problems/matching-pair5320/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-09T03:35:48.879Z",
+  "lastSolvedAt": "2026-12-09T03:35:48.879Z",
+  "attempts": [
+    {
+      "sid": "matching-pair5320-7817486ec63e",
+      "lang": "Python3",
+      "ts": 1796787348879,
+      "file": "solution_20261209_matchingpair53207817486ec63e.py"
+    }
+  ]
+}
