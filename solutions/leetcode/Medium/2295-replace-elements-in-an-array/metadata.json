@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "id": "2295",
+  "title": "Replace Elements in an Array",
+  "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Simulation"
+  ],
+  "firstSolvedAt": "2026-12-10T14:02:12.000Z",
+  "lastSolvedAt": "2026-12-10T14:02:12.000Z",
+  "attempts": [
+    {
+      "sid": "2214009415",
+      "lang": "Python3",
+      "ts": 1796911332000,
+      "file": "solution_20261210_2214009415.py",
+      "runtimeMs": 0,
+      "memoryKb": 65953
+    }
+  ]
+}
