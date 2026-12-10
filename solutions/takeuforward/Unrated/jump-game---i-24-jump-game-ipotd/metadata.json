@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "jump-game---i",
+  "title": "24. Jump Game - IPOTD",
+  "url": "https://takeuforward.org/practice/dsa/jump-game---i",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-10T13:59:30.591Z",
+  "lastSolvedAt": "2026-12-10T13:59:30.591Z",
+  "attempts": [
+    {
+      "sid": "jump-game---i-54414d9e6559",
+      "lang": "Python3",
+      "ts": 1796911170591,
+      "file": "solution_20261210_jumpgamei54414d9e6559.py"
+    }
+  ]
+}
