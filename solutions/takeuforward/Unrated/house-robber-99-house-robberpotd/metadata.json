@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "house-robber",
+  "title": "99. House robberPOTD",
+  "url": "https://takeuforward.org/practice/dsa/house-robber",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-13T11:25:05.486Z",
+  "lastSolvedAt": "2026-12-13T11:25:05.486Z",
+  "attempts": [
+    {
+      "sid": "house-robber-9033202286e2",
+      "lang": "Python3",
+      "ts": 1797161105486,
+      "file": "solution_20261213_houserobber9033202286e2.py"
+    }
+  ]
+}
