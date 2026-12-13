@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "maximum-height-of-the-staircase5755",
+  "title": "Simple C++ Soln",
+  "url": "https://www.geeksforgeeks.org/problems/maximum-height-of-the-staircase5755/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-13T11:24:33.917Z",
+  "lastSolvedAt": "2026-12-13T11:24:33.917Z",
+  "attempts": [
+    {
+      "sid": "maximum-height-of-the-staircase5755-f8d31556da4b",
+      "lang": "Python3",
+      "ts": 1797161073917,
+      "file": "solution_20261213_maximumheightofthestaircase5755f8d31556da4b.py"
+    }
+  ]
+}
