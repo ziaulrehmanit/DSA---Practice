@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "grid-unique-paths",
+  "title": "17. Grid unique pathsPOTD",
+  "url": "https://takeuforward.org/practice/dsa/grid-unique-paths",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-15T02:10:08.710Z",
+  "lastSolvedAt": "2026-12-15T02:10:08.710Z",
+  "attempts": [
+    {
+      "sid": "grid-unique-paths-f2ce60d75197",
+      "lang": "Python3",
+      "ts": 1797300608710,
+      "file": "solution_20261215_griduniquepathsf2ce60d75197.py"
+    }
+  ]
+}
