@@ -1,18 +1,18 @@
 # Solutions
 
-**748** problems · **911** accepted submissions
+**749** problems · **912** accepted submissions
 
 | Platform | Problems |
 |---|---:|
 | geeksforgeeks | 430 |
 | leetcode | 261 |
-| takeuforward | 57 |
+| takeuforward | 58 |
 
 | Difficulty | Problems |
 |---|---:|
 | Easy | 528 |
 | Medium | 151 |
-| Unrated | 57 |
+| Unrated | 58 |
 | Hard | 12 |
 
 ## Recent

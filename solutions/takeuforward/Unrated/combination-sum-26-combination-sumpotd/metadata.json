@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "combination-sum",
+  "title": "26. Combination SumPOTD",
+  "url": "https://takeuforward.org/practice/dsa/combination-sum",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-03T18:08:12.086Z",
+  "lastSolvedAt": "2026-12-03T18:08:12.086Z",
+  "attempts": [
+    {
+      "sid": "combination-sum-f1977e9339c9",
+      "lang": "Python3",
+      "ts": 1796321292086,
+      "file": "solution_20261203_combinationsumf1977e9339c9.py"
+    }
+  ]
+}
