@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "check-if-given-four-points-form-a-square3026",
+  "title": "Check if Four Points Form a Square",
+  "url": "https://www.geeksforgeeks.org/problems/check-if-given-four-points-form-a-square3026/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-16T18:00:16.007Z",
+  "lastSolvedAt": "2026-12-16T18:00:16.007Z",
+  "attempts": [
+    {
+      "sid": "check-if-given-four-points-form-a-square3026-33ec1abde441",
+      "lang": "Python3",
+      "ts": 1797444016007,
+      "file": "solution_20261216_checkifgivenfourpointsformasquare302633ec1abde441.py"
+    }
+  ]
+}
