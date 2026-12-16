@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "longest-common-subsequence",
+  "title": "25. Longest common subsequencePOTD",
+  "url": "https://takeuforward.org/practice/dsa/longest-common-subsequence",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-16T17:59:37.740Z",
+  "lastSolvedAt": "2026-12-16T17:59:37.740Z",
+  "attempts": [
+    {
+      "sid": "longest-common-subsequence-d168c5eaf03e",
+      "lang": "Python3",
+      "ts": 1797443977740,
+      "file": "solution_20261216_longestcommonsubsequenced168c5eaf03e.py"
+    }
+  ]
+}
