@@ -11,7 +11,7 @@
     "Monotonic Stack"
   ],
   "firstSolvedAt": "2026-07-30T18:02:07.000Z",
-  "lastSolvedAt": "2026-07-30T18:02:07.000Z",
+  "lastSolvedAt": "2026-12-17T15:18:29.000Z",
   "attempts": [
     {
       "sid": "2087908505",
@@ -20,6 +20,14 @@
       "file": "solution_20260730_2087908505.py",
       "runtimeMs": 109,
       "memoryKb": 18871
+    },
+    {
+      "sid": "2219240371",
+      "lang": "Python3",
+      "ts": 1797520709000,
+      "file": "solution_20261217_2219240371.py",
+      "runtimeMs": 0,
+      "memoryKb": 18980
     }
   ]
 }
