@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "insert-before-given-node-in-dll",
+  "title": "927. Insert before given node in Doubly Linked List",
+  "url": "https://takeuforward.org/practice/dsa/insert-before-given-node-in-dll",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-22T14:39:21.907Z",
+  "lastSolvedAt": "2026-12-22T14:39:21.907Z",
+  "attempts": [
+    {
+      "sid": "insert-before-given-node-in-dll-1a7b76e0e3b8",
+      "lang": "Python3",
+      "ts": 1797950361907,
+      "file": "solution_20261222_insertbeforegivennodeindll1a7b76e0e3b8.py"
+    }
+  ]
+}
