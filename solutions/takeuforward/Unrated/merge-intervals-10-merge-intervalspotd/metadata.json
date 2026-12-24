@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "merge-intervals",
+  "title": "10. Merge IntervalsPOTD",
+  "url": "https://takeuforward.org/practice/dsa/merge-intervals",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-24T19:45:54.369Z",
+  "lastSolvedAt": "2026-12-24T19:45:54.369Z",
+  "attempts": [
+    {
+      "sid": "merge-intervals-051c2ba8c981",
+      "lang": "Python3",
+      "ts": 1798141554369,
+      "file": "solution_20261224_mergeintervals051c2ba8c981.py"
+    }
+  ]
+}
