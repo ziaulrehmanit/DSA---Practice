@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "insert-interval",
+  "title": "40. Insert IntervalPOTD",
+  "url": "https://takeuforward.org/practice/dsa/insert-interval",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-26T09:59:15.182Z",
+  "lastSolvedAt": "2026-12-26T09:59:15.182Z",
+  "attempts": [
+    {
+      "sid": "insert-interval-e4e6107f8704",
+      "lang": "Python3",
+      "ts": 1798279155182,
+      "file": "solution_20261226_insertintervale4e6107f8704.py"
+    }
+  ]
+}
