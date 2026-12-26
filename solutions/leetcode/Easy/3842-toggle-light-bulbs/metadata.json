@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "id": "3842",
+  "title": "Toggle Light Bulbs",
+  "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Simulation"
+  ],
+  "firstSolvedAt": "2026-12-26T08:52:46.000Z",
+  "lastSolvedAt": "2026-12-26T08:52:46.000Z",
+  "attempts": [
+    {
+      "sid": "2225055553",
+      "lang": "Python3",
+      "ts": 1798275166000,
+      "file": "solution_20261226_2225055553.py",
+      "runtimeMs": 0,
+      "memoryKb": 18816
+    }
+  ]
+}
