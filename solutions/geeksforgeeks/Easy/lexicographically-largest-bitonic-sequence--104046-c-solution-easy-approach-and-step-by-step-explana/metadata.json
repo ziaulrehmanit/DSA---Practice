@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "lexicographically-largest-bitonic-sequence--104046",
+  "title": "🌟 C++ Solution  ||  Easy Approach and Step by Step Explanation",
+  "url": "https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-27T09:17:33.983Z",
+  "lastSolvedAt": "2026-12-27T09:17:33.983Z",
+  "attempts": [
+    {
+      "sid": "lexicographically-largest-bitonic-sequence--104046-486dc1b8c431",
+      "lang": "Python3",
+      "ts": 1798363053983,
+      "file": "solution_20261227_lexicographicallylargestbitonicsequence104046486dc1b8c431.py"
+    }
+  ]
+}
