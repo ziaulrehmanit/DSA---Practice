@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "meeting-rooms",
+  "title": "72. Meeting RoomsPOTD",
+  "url": "https://takeuforward.org/practice/dsa/meeting-rooms",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-27T11:06:03.763Z",
+  "lastSolvedAt": "2026-12-27T11:06:03.763Z",
+  "attempts": [
+    {
+      "sid": "meeting-rooms-da0d60714e67",
+      "lang": "Python3",
+      "ts": 1798369563763,
+      "file": "solution_20261227_meetingroomsda0d60714e67.py"
+    }
+  ]
+}
