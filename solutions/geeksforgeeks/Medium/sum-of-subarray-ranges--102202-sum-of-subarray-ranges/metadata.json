@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "sum-of-subarray-ranges--102202",
+  "title": "Sum of Subarray Ranges",
+  "url": "https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1",
+  "difficulty": "Medium",
+  "tags": [],
+  "firstSolvedAt": "2026-12-28T18:24:37.917Z",
+  "lastSolvedAt": "2026-12-28T18:24:37.917Z",
+  "attempts": [
+    {
+      "sid": "sum-of-subarray-ranges--102202-b0e11f362599",
+      "lang": "Python3",
+      "ts": 1798482277917,
+      "file": "solution_20261228_sumofsubarrayranges102202b0e11f362599.py"
+    }
+  ]
+}
