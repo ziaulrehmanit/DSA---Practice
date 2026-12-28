@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "top-k-frequent-elements",
+  "title": "98. Top K Frequent ElementsPOTD",
+  "url": "https://takeuforward.org/practice/dsa/top-k-frequent-elements",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-28T18:25:23.858Z",
+  "lastSolvedAt": "2026-12-28T18:25:23.858Z",
+  "attempts": [
+    {
+      "sid": "top-k-frequent-elements-b8e3a7d44369",
+      "lang": "Python3",
+      "ts": 1798482323858,
+      "file": "solution_20261228_topkfrequentelementsb8e3a7d44369.py"
+    }
+  ]
+}
