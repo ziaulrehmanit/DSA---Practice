@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "minimum-subsets-with-distinct-elements",
+  "title": "🌟 C++ Solution  ||  Easy Approach and Step by Step Explanation",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-29T12:37:41.072Z",
+  "lastSolvedAt": "2026-12-29T12:37:41.072Z",
+  "attempts": [
+    {
+      "sid": "minimum-subsets-with-distinct-elements-e55f15fb6353",
+      "lang": "Python3",
+      "ts": 1798547861072,
+      "file": "solution_20261229_minimumsubsetswithdistinctelementse55f15fb6353.py"
+    }
+  ]
+}
