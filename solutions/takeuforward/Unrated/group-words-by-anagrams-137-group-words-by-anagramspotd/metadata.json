@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "group-words-by-anagrams",
+  "title": "137.  Group Words by AnagramsPOTD",
+  "url": "https://takeuforward.org/practice/dsa/group-words-by-anagrams",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-29T12:41:34.877Z",
+  "lastSolvedAt": "2026-12-29T12:41:34.877Z",
+  "attempts": [
+    {
+      "sid": "group-words-by-anagrams-de57453aa678",
+      "lang": "Python3",
+      "ts": 1798548094877,
+      "file": "solution_20261229_groupwordsbyanagramsde57453aa678.py"
+    }
+  ]
+}
