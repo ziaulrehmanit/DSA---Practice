@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "count-subarrays-with-given-sum",
+  "title": "265. Count subarrays with given sumPOTD",
+  "url": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-sum",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-30T15:05:50.021Z",
+  "lastSolvedAt": "2026-12-30T15:05:50.021Z",
+  "attempts": [
+    {
+      "sid": "count-subarrays-with-given-sum-97687c9ab59f",
+      "lang": "Python3",
+      "ts": 1798643150021,
+      "file": "solution_20261230_countsubarrayswithgivensum97687c9ab59f.py"
+    }
+  ]
+}
