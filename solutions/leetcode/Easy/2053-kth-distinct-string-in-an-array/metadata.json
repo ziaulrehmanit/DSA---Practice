@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "id": "2053",
+  "title": "Kth Distinct String in an Array",
+  "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "firstSolvedAt": "2026-12-30T14:31:31.000Z",
+  "lastSolvedAt": "2026-12-30T14:31:31.000Z",
+  "attempts": [
+    {
+      "sid": "2228225311",
+      "lang": "Python3",
+      "ts": 1798641091000,
+      "file": "solution_20261230_2228225311.py",
+      "runtimeMs": 0,
+      "memoryKb": 19199
+    }
+  ]
+}
