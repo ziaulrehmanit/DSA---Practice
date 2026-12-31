@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "sum-of-product-of-x-and-y-with-floornx-y3711",
+  "title": "python code   ||   Easy solution",
+  "url": "https://www.geeksforgeeks.org/problems/sum-of-product-of-x-and-y-with-floornx-y3711/1",
+  "difficulty": "Easy",
+  "tags": [],
+  "firstSolvedAt": "2026-12-31T14:34:05.305Z",
+  "lastSolvedAt": "2026-12-31T14:34:05.305Z",
+  "attempts": [
+    {
+      "sid": "sum-of-product-of-x-and-y-with-floornx-y3711-02a4c9a835a8",
+      "lang": "Python3",
+      "ts": 1798727645305,
+      "file": "solution_20261231_sumofproductofxandywithfloornxy371102a4c9a835a8.py"
+    }
+  ]
+}
