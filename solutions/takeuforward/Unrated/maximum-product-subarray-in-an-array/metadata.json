@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "maximum-product-subarray-in-an-array",
+  "title": "Maximum Product Subarray in an Array",
+  "url": "https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-31T20:38:50.396Z",
+  "lastSolvedAt": "2026-12-31T20:38:50.396Z",
+  "attempts": [
+    {
+      "sid": "maximum-product-subarray-in-an-array-0f4170f0082f",
+      "lang": "Python3",
+      "ts": 1798749530396,
+      "file": "solution_20261231_maximumproductsubarrayinanarray0f4170f0082f.py"
+    }
+  ]
+}
