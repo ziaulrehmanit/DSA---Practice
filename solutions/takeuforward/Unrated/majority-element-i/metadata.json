@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "majority-element-i",
+  "title": "Majority Element-I",
+  "url": "https://takeuforward.org/practice/dsa/majority-element-i",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2026-12-31T20:09:50.932Z",
+  "lastSolvedAt": "2026-12-31T20:09:50.932Z",
+  "attempts": [
+    {
+      "sid": "majority-element-i-10e56c357a83",
+      "lang": "Python3",
+      "ts": 1798747790932,
+      "file": "solution_20261231_majorityelementi10e56c357a83.py"
+    }
+  ]
+}
