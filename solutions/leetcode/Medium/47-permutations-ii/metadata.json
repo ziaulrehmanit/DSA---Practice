@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "id": "47",
+  "title": "Permutations II",
+  "url": "https://leetcode.com/problems/permutations-ii/",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Backtracking",
+    "Sorting"
+  ],
+  "firstSolvedAt": "2027-01-01T21:57:43.000Z",
+  "lastSolvedAt": "2027-01-01T21:57:43.000Z",
+  "attempts": [
+    {
+      "sid": "2229809425",
+      "lang": "Python3",
+      "ts": 1798840663000,
+      "file": "solution_20270101_2229809425.py",
+      "runtimeMs": 3,
+      "memoryKb": 19422
+    }
+  ]
+}
