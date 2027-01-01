@@ -1,6 +1,6 @@
 # Solutions
 
-**784** problems · **949** accepted submissions
+**784** problems · **950** accepted submissions
 
 | Platform | Problems |
 |---|---:|
@@ -19,7 +19,7 @@
 
 | Date | Platform | Problem | Difficulty | Attempts |
 |---|---|---|---|---:|
-| 2027-01-01 | leetcode | [46\. Permutations](./leetcode/Medium/46-permutations) | Medium | 1 |
+| 2027-01-01 | leetcode | [46\. Permutations](./leetcode/Medium/46-permutations) | Medium | 2 |
 | 2027-01-01 | takeuforward | [distinct\-numbers\-in\-each\-subarray\. 226\. Distinct Numbers in Each SubarrayPOTD](./takeuforward/Unrated/distinct-numbers-in-each-subarray-226-distinct-numbers-in-each-subarraypotd) | Unrated | 1 |
 | 2027-01-01 | leetcode | [278\. First Bad Version](./leetcode/Easy/278-first-bad-version) | Easy | 1 |
 | 2027-01-01 | geeksforgeeks | [split\-into\-subsequences\. 🌟 C\+\+ Solution \|\| Easy Approach and Step by Step Explanation](./geeksforgeeks/Unrated/split-into-subsequences-c-solution-easy-approach-and-step-by-step-explanation) | Unrated | 1 |
