@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "id": "46",
+  "title": "Permutations",
+  "url": "https://leetcode.com/problems/permutations/",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Backtracking"
+  ],
+  "firstSolvedAt": "2027-01-01T20:14:26.000Z",
+  "lastSolvedAt": "2027-01-01T20:14:26.000Z",
+  "attempts": [
+    {
+      "sid": "2229782563",
+      "lang": "Python3",
+      "ts": 1798834466000,
+      "file": "solution_20270101_2229782563.py",
+      "runtimeMs": 0,
+      "memoryKb": 19164
+    }
+  ]
+}
