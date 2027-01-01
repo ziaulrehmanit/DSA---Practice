@@ -1,0 +1,18 @@
+{
+  "platform": "takeuforward",
+  "id": "distinct-numbers-in-each-subarray",
+  "title": "226. Distinct Numbers in Each SubarrayPOTD",
+  "url": "https://takeuforward.org/practice/dsa/distinct-numbers-in-each-subarray",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2027-01-01T18:26:57.206Z",
+  "lastSolvedAt": "2027-01-01T18:26:57.206Z",
+  "attempts": [
+    {
+      "sid": "distinct-numbers-in-each-subarray-913600d1d65d",
+      "lang": "Python3",
+      "ts": 1798828017206,
+      "file": "solution_20270101_distinctnumbersineachsubarray913600d1d65d.py"
+    }
+  ]
+}
