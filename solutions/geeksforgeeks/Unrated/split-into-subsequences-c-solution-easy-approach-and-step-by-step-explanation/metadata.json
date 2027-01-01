@@ -1,0 +1,18 @@
+{
+  "platform": "geeksforgeeks",
+  "id": "split-into-subsequences",
+  "title": "🌟 C++ Solution  ||  Easy Approach and Step by Step Explanation",
+  "url": "https://www.geeksforgeeks.org/problems/split-into-subsequences/1",
+  "difficulty": "Unrated",
+  "tags": [],
+  "firstSolvedAt": "2027-01-01T15:07:07.936Z",
+  "lastSolvedAt": "2027-01-01T15:07:07.936Z",
+  "attempts": [
+    {
+      "sid": "split-into-subsequences-c689fe33c743",
+      "lang": "Python3",
+      "ts": 1798816027936,
+      "file": "solution_20270101_splitintosubsequencesc689fe33c743.py"
+    }
+  ]
+}
